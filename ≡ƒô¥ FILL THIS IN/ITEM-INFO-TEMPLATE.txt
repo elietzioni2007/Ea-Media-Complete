@@ -1,0 +1,41 @@
+# This file goes INSIDE a product or project folder
+# It gives that specific item a name, price, description etc.
+# Everything is optional — delete lines you don't need
+# If you delete this whole file the folder name becomes the title
+
+NAME:         [e.g. Blue Horizon / Classic Burger / Growth Package]
+PRICE:        [e.g. CHF 450 / CHF 18.50 / CHF 800/month / from CHF 200 / On request]
+DESCRIPTION:  [1-2 sentences about this item]
+AVAILABLE:    [Yes / No — sold / Coming soon / Limited stock]
+TAGS:         [comma separated e.g. Original, Signed / Vegan, Gluten-free / Bestseller]
+
+# For products with variants (sizes, colors, options):
+# VARIANT: Size — S / M / L / XL
+# VARIANT: Color — Black / White / Navy
+# VARIANT: Engine — 2.0L / 3.0L / Electric
+
+# For art specifically:
+# DIMENSIONS: [e.g. 60 x 80 cm]
+# MEDIUM:     [e.g. Oil on canvas / Watercolor / Digital print]
+# EDITION:    [e.g. Original / Limited edition of 10 / Open edition]
+# YEAR:       [e.g. 2024]
+
+# For cars specifically:
+# YEAR:       [e.g. 2021]
+# KM:         [e.g. 45,000 km]
+# ENGINE:     [e.g. 2.0 TDI 150 PS]
+# FUEL:       [e.g. Diesel / Petrol / Electric / Hybrid]
+# GEARBOX:    [e.g. Automatic / Manual]
+# COLOR:      [e.g. Midnight Blue]
+
+# For menu items specifically:
+# ALLERGENS:  [e.g. Gluten, Dairy, Nuts]
+# CALORIES:   [e.g. 650 kcal]
+# SPICY:      [Yes / No]
+# VEGAN:      [Yes / No]
+# VEGETARIAN: [Yes / No]
+
+# For project cards:
+# YEAR:       [e.g. 2024]
+# CLIENT:     [e.g. évoila Boutique]
+# TAGS:       [e.g. Social Media, Photography / Website, Branding]

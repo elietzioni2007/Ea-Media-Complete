@@ -1,0 +1,3 @@
+Drop full-page screenshots of websites you want to copy the style from.
+Name them clearly: stripe-hero.png, competitor-layout.png
+Then tell Cursor: look at the screenshot and copy that layout/style.

@@ -1,0 +1,3 @@
+Rename this folder to your project name.
+Drop photos inside. Add info.txt if you want a custom name or description.
+For matching videos go to VIDEOS/projects/ and create a folder with the same name.

@@ -1,0 +1,12 @@
+TWO WAYS TO USE THIS FOLDER:
+
+WAY 1 — Simple (no categories):
+Create subfolders named after each product.
+Example: iphone-17/ or burger-classic/ or blue-horizon/
+Add an info.txt inside with NAME, PRICE, DESCRIPTION.
+
+WAY 2 — With categories (for menus, catalogues, etc.):
+Create folders starting with CATEGORY- for each group.
+Example: CATEGORY-starters/ or CATEGORY-mains/ or CATEGORY-desserts/
+Put product subfolders inside those.
+Cursor adds tab navigation so visitors can browse by category.

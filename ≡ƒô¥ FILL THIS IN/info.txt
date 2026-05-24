@@ -1,0 +1,138 @@
+================================================================
+  FILL THIS IN — the only file you edit per client
+  Replace text after each colon with real info
+  Delete entire lines you don't need
+  Cursor reads this and builds the whole website from it
+================================================================
+
+COMPANY NAME:     [e.g. Garage Müller AG]
+TAGLINE:          [e.g. Premium cars in Bern since 1998]
+ONE SENTENCE:     [e.g. We help businesses grow with strategy, content and modern web presence.]
+INDUSTRY:         [e.g. Automotive / Restaurant / Fitness / Fashion / Agency / Real Estate / Beauty]
+LANGUAGE:         [German / English / French / German+French / German+English]
+CITY:             [e.g. Bern, Switzerland]
+EMAIL:            [e.g. info@client.ch]
+PHONE:            [e.g. +41 31 000 00 00]
+WHATSAPP:         [e.g. +41 79 000 00 00 — adds floating WhatsApp button]
+ADDRESS:          [e.g. Musterstrasse 12, 3000 Bern]
+GOOGLE MAPS:      [paste Google Maps share link — embeds map in contact section]
+WEBSITE:          [e.g. https://client.ch]
+
+# SOCIAL MEDIA — delete lines that don't exist
+INSTAGRAM:        [https://instagram.com/handle]
+TIKTOK:           [https://tiktok.com/@handle]
+LINKEDIN:         [https://linkedin.com/company/handle]
+FACEBOOK:         [https://facebook.com/handle]
+YOUTUBE:          [https://youtube.com/@handle]
+
+----------------------------------------------------------------
+STYLE (delete all but one):
+----------------------------------------------------------------
+STYLE: Dark cinematic        ← dark bg, huge bold text, like pletor.ai
+# STYLE: Dark luxury         ← black + gold, like porsche.com
+# STYLE: Stripe-like         ← light bg, animated gradient, floating cards
+# STYLE: Swiss clean         ← white, minimal, very professional
+# STYLE: Bold black          ← pure black + neon, gyms / sports
+# STYLE: Warm minimal        ← cream, warm tones, restaurants / wellness
+# STYLE: Editorial           ← white, serif, fashion / boutique
+
+ACCENT COLOR:     #FFFFFF
+# Replace: #C9A84C gold / #FF3C00 orange / #0066FF blue / #00E676 green
+
+# Copy the vibe from this website (optional):
+# COPY VIBE FROM: https://stripe.com
+
+----------------------------------------------------------------
+HERO:
+----------------------------------------------------------------
+HERO HEADLINE:    [e.g. Premium Cars in Bern]
+HERO SUBTEXT:     [e.g. Personal service and fair prices since 1998]
+HERO BUTTON 1:    [e.g. See Our Work] → [e.g. #projects]
+HERO BUTTON 2:    [e.g. Contact Us] → #contact
+
+----------------------------------------------------------------
+ABOUT:
+----------------------------------------------------------------
+ABOUT HEADING:    [e.g. More than just a garage.]
+ABOUT TEXT:       [2-3 sentences. Who they are, what makes them special.]
+
+# Big animated stats (optional — delete if not needed):
+# STAT: [25+] — [Years experience]
+# STAT: [500+] — [Happy customers]
+# STAT: [3] — [Locations]
+
+----------------------------------------------------------------
+SERVICES (add as many as needed):
+----------------------------------------------------------------
+SERVICE: [Name] — [Description] — [optional: Price]
+SERVICE: [Name] — [Description] — [optional: Price]
+SERVICE: [Name] — [Description] — [optional: Price]
+
+----------------------------------------------------------------
+OPENING HOURS (delete if not needed — restaurants, shops, gyms):
+----------------------------------------------------------------
+# HOURS: Monday–Friday — 08:00–18:00
+# HOURS: Saturday — 09:00–16:00
+# HOURS: Sunday — Closed
+
+----------------------------------------------------------------
+BOOKING / RESERVATION FORM (delete if not needed):
+----------------------------------------------------------------
+# BOOKING: restaurant        ← form with date, time, number of guests
+# BOOKING: salon             ← form with service, preferred staff, date, time
+# BOOKING: consultation      ← form with topic, preferred date, contact details
+# BOOKING: test-drive        ← form with car model, preferred date, licence held
+# BOOKING: class             ← form with class type, date, experience level
+# (Contact form is always included. This adds a SEPARATE booking form.)
+
+----------------------------------------------------------------
+SCHEDULE / TIMETABLE (delete if not needed — gyms, studios, schools):
+----------------------------------------------------------------
+# Add class/event schedule rows like this:
+# SCHEDULE: Monday 09:00 — Yoga Basics — Studio A — Max 12 people
+# SCHEDULE: Monday 11:00 — HIIT — Main Floor — Max 20 people
+# SCHEDULE: Tuesday 18:30 — Pilates — Studio B — Max 10 people
+# (As many SCHEDULE lines as needed)
+
+----------------------------------------------------------------
+TEAM (delete if not needed — put photos in PHOTOS/3 - TEAM/):
+----------------------------------------------------------------
+# TEAM: [Full Name] — [Role] — [optional: short bio 1 sentence]
+# TEAM: [Full Name] — [Role]
+# Photo filename must start with first name: simon.jpg for Simon Anderegg
+
+----------------------------------------------------------------
+REVIEWS (delete if none):
+----------------------------------------------------------------
+# REVIEW: "[Quote]" — [Name], [Source e.g. Google]
+# REVIEW: "[Quote]" — [Name], Google
+# REVIEW: "[Quote]" — [Name], Google
+
+----------------------------------------------------------------
+CONTACT FORM:
+----------------------------------------------------------------
+CONTACT HEADING:  [e.g. Let's talk. / Kontakt. / Contactez-nous.]
+CONTACT SUBTEXT:  [e.g. We reply within 24 hours.]
+FORM BUTTON:      [e.g. Send message / Nachricht senden / Envoyer]
+FORMSPREE ID:     REPLACE_WITH_YOUR_ID
+# Get your free ID at formspree.io
+
+# Extra form fields beyond Name + Email + Message (delete unused):
+# FORM FIELD: Phone number
+# FORM FIELD: Company name
+# FORM FIELD: Budget range
+# FORM FIELD: Project type
+
+----------------------------------------------------------------
+COOKIE BANNER (required if using analytics or tracking):
+----------------------------------------------------------------
+# COOKIES: Yes     ← adds a GDPR cookie consent banner
+# COOKIES: No      ← no banner (default — only use if no analytics)
+
+----------------------------------------------------------------
+LEGAL (required for Swiss websites — do not delete):
+----------------------------------------------------------------
+IMPRESSUM:        /impressum.html
+DATENSCHUTZ:      /datenschutz.html
+LEGAL NAME:       [e.g. Garage Müller AG]
+UID:              [e.g. CHE-123.456.789]

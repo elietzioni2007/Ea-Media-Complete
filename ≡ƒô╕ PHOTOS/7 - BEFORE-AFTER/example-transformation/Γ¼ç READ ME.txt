@@ -1,0 +1,5 @@
+Before/After comparisons — for beauty salons, car detailing, renovations, fitness.
+Rename 'example-transformation' to describe what it is.
+Drop BEFORE photo in the before/ subfolder.
+Drop AFTER photo in the after/ subfolder.
+Cursor shows an interactive slider comparing the two.

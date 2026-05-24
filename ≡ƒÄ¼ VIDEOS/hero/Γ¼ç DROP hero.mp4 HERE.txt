@@ -1,0 +1,2 @@
+Drop hero background video here. Name it hero.mp4
+This plays fullscreen at the top instead of a photo.

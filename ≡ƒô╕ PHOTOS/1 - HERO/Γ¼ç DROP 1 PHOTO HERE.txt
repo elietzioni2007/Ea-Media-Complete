@@ -1,0 +1,2 @@
+Drop 1 photo or video here. This is the big fullscreen background at the top.
+If VIDEOS/hero/ has a video that plays instead.

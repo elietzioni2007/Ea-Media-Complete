@@ -1,0 +1,3 @@
+Rename this folder to your product name.
+Drop photos inside.
+Add info.txt with NAME, PRICE, DESCRIPTION (optional but recommended).

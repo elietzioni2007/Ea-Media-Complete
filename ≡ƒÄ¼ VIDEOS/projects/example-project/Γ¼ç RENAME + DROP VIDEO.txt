@@ -1,0 +1,3 @@
+Rename this folder to match a project folder name.
+Drop the project video(s) inside.
+The matching project card gets a play button automatically.

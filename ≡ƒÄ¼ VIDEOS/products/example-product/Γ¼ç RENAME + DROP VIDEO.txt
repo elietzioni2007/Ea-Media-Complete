@@ -1,0 +1,3 @@
+Rename this folder to match a product folder name.
+Drop the product video(s) inside.
+The matching product card gets a play button automatically.

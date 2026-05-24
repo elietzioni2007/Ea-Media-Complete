@@ -1,0 +1,2 @@
+Drop general brand photos here. Lifestyle, behind the scenes, atmosphere.
+Videos go in VIDEOS/gallery/ and appear in the same grid.

@@ -1,0 +1,14 @@
+TWO WAYS TO USE THIS FOLDER:
+
+WAY 1 — Simple (no categories):
+Just create subfolders named after each project.
+Example: evolila/ or carshow-zuerich/
+Each subfolder = one project card on the website.
+
+WAY 2 — With categories (for filtering):
+Create folders starting with CATEGORY- for each group.
+Example: CATEGORY-social-media/ or CATEGORY-websites/
+Then put project subfolders inside those.
+Cursor adds filter buttons so visitors can filter by category.
+
+Videos for any project go in VIDEOS/projects/same-name/

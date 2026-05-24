@@ -1,0 +1,4 @@
+Drop PDF files here. Name them what you want the download button to say.
+menu.pdf → Download our menu button
+catalogue.pdf → Download catalogue button
+pricelist.pdf → View price list button
